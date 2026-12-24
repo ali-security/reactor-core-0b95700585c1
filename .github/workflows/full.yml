@@ -2,8 +2,6 @@ name: Full Check
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 14 * * 0"
 permissions: read-all
 jobs:
   run-tests:
